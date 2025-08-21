@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Realize seu cadastro</title>
+    <link rel="shortcut icon" href="./icon/moon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div id="main-login">
+      <div class="left-login">
+        <h1>Se cadastre,<br />e entre para o nosso time!</h1>
+      </div>
+
+      <div class="right-login">
+        <div class="card-login">
+          <div class="login-name">
+            <h1>Cadastro</h1>
+            <button id="button">
+              <img
+                class="icon"
+                src="https://cdn0.iconfinder.com/data/icons/phosphor-fill-vol-4/256/sun-fill-256.png"
+                style="filter: invert(1)"
+                alt="theme"
+              />
+            </button>
+          </div>
+
+          <div class="textfield">
+            <label for="usuario">Usuário</label>
+            <input
+              type="text"
+              id="usuario"
+              name="usuario"
+              placeholder="Digite seu nome de usuário"
+              required
+            />
+          </div>
+
+          <div class="textfield">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Digite seu email"
+              required
+            />
+          </div>
+
+          <div class="textfield">
+            <label for="senha">Senha</label>
+            <input
+              type="password"
+              id="senha"
+              name="senha"
+              placeholder="Digite sua senha"
+              required
+            />
+          </div>
+
+          <button
+            type="button"
+            class="button-login"
+            onclick="validarCadastro()"
+          >
+            Registrar-se
+          </button>
+
+          <div id="footer">
+            <span class="create-account">Já possui conta?</span>
+            <a href="index.html">Faça login!</a><br />
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>
